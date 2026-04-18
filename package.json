@@ -1,0 +1,22 @@
+{
+  "name": "lease-abstraction-mcp",
+  "version": "0.1.0",
+  "description": "Node.js MCP server for lease abstraction staging queries",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "lease",
+    "azure",
+    "claude"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.23.8"
+  }
+}
